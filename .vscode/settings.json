@@ -1,0 +1,33 @@
+{
+  "files.autoSave": "onFocusChange",
+  "files.associations": {
+    "*.scss": "scss",
+    "*.less": "less",
+    "*.vm": "html",
+    "*.sass": "scss",
+    "*.jsx": "javascriptreact"
+  },
+  "extensions.ignoreRecommendations": true,
+  "editor.wordSeparators": "`~!@#$%^&*()=+[{]}\\|;:'\",.<>/?",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "editor.wordWrap": "on",
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.fixAll.stylelint": "explicit"
+  },
+  "eslint.workingDirectories": [
+    {
+      "mode": "auto"
+    }
+  ],
+  "typescript.format.enable": false,
+  "javascript.format.enable": false,
+  "typescript.tsserver.enableTracing": true,
+  "editor.renderWhitespace": "none",
+  "javascript.validate.enable": false,
+  "editor.inlineSuggest.enabled": true,
+  "stylelint.validate": [
+    "less",
+  ],
+}
